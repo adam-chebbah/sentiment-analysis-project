@@ -68,7 +68,7 @@ def extract_group_id_from_url(url):
 
 def extract_post_id_from_url(url):
     """Extract a post ID from a post URL."""
-    for pattern in (r'/groups/[^/]+/posts/(\d+)', r'/posts/(\d+)'):
+    for pattern in (r'/groups/[^/]+/posts/(\d+)', r'/posts/(\d+)', r'/permalink/(\d+)', r'story_fbid=(\d+)'):
         m = re.search(pattern, url)
         if m:
             log(f"  Found post ID in URL: {m.group(1)}")
