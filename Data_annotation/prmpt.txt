@@ -381,7 +381,7 @@ Report:
 - Existing annotation progress.
 - First row requiring annotation.
 
-Then annotate the first 20 unannotated comments.
+Then annotate the first 100 unannotated comments.
 
 Save after every comment.
 
