@@ -1,3 +1,54 @@
-# Python bytecode cache
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda-env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets / credentials / local env
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Model caches & large Hugging Face downloads
+.cache/
+huggingface_cache/
+*.safetensors
+*.bin
+# --- Earlier rules (commented out because they conflict with the reorganized delivery folder) ---
+# *.pt
+# *.pth
+# aste_outputs/
+# full_comments.csv
+# data/processed/
+# data/splits/
+
+# --- Updated rules ---
+# Ignore large/temporary training checkpoints, model weights & zip archives, while allowing metrics, plots, and dataset files
+model_training_metrics_plots_best_model/aste_outputs/best_model/model_weights.pt
+model_training_metrics_plots_best_model/aste_outputs/checkpoints/
+*.zip
+*.log

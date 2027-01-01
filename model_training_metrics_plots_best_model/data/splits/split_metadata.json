@@ -1,0 +1,48 @@
+{
+  "raw_csv": "full_comments.csv",
+  "seed": 42,
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "missing_topic_label": "Missing topic",
+  "stratify_by_topic": true,
+  "stratify_by_has_triplet": true,
+  "grouped_by_post_id": false,
+  "min_stratum_for_three_way": 3,
+  "counts": {
+    "total": 686,
+    "train": 481,
+    "validation": 106,
+    "test": 99
+  },
+  "per_topic_strategy": {
+    "Missing topic": "topic_only(has_triplet=1_only)",
+    "chinois general": "topic_only(has_triplet=1_only)",
+    "coolray": "topic_only(has_triplet=1_only)",
+    "cvt chinoise": "topic_only(has_triplet=1_only)",
+    "emegrand": "topic_only(has_triplet=1_only)",
+    "euro chinoi": "topic_only(has_triplet=1_only)",
+    "gs3": "topic_only(has_triplet=1_only)",
+    "gs3 medium vs coolray super max": "topic_only(has_triplet=1_only)",
+    "gs3 vs coolray": "topic_only(has_triplet=1_only)",
+    "gx3 pro": "topic_only(has_triplet=1_only)",
+    "kx1": "topic_only(has_triplet=1_only)",
+    "kx1 vs livan": "fallback_small_topic(n=1<3)",
+    "livan global vs chinoise": "topic_only(has_triplet=1_only)",
+    "mg5": "topic_only(has_triplet=1_only)",
+    "mg5 vs livan": "fallback_small_topic(n=1<3)",
+    "mg5 vs riewe i5": "topic_only(has_triplet=1_only)",
+    "mpi 1.5m vs tsi 1.0": "topic_only(has_triplet=1_only)",
+    "t cross": "topic_only(has_triplet=1_only)",
+    "t roc": "topic_only(has_triplet=1_only)",
+    "taqua": "topic_only(has_triplet=1_only)",
+    "tharu vs coolray": "topic_only(has_triplet=1_only)",
+    "tiggo 2 pro": "topic_only(has_triplet=1_only)",
+    "tiggo 4 pro": "topic_only(has_triplet=1_only)",
+    "vs5": "topic_only(has_triplet=1_only)",
+    "vs7": "topic_only(has_triplet=1_only)",
+    "x70 plus": "topic_only(has_triplet=1_only)"
+  }
+}

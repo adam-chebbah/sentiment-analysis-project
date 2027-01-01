@@ -1,0 +1,127 @@
+# ==============================================================================
+# DziriBERT Span-Based ASTE Configuration
+# ==============================================================================
+# Single source of truth for data paths, model hyperparameters, training,
+# optional MLM domain-adaptive pretraining, evaluation, checkpointing, and plots.
+# All values can be overridden via CLI arguments without editing source code.
+# A resolved snapshot is saved inside aste_outputs/experiments/<run_id>/config.yaml.
+
+paths:
+  raw_csv: "full_comments.csv"
+  processed_dir: "data/processed"
+  validated_csv: "data/processed/validated_comments.csv"
+  data_quality_report_json: "data/processed/data_quality_report.json"
+  data_quality_report_csv: "data/processed/data_quality_issues.csv"
+  splits_dir: "data/splits"
+  train_csv: "data/splits/train.csv"
+  validation_csv: "data/splits/validation.csv"
+  test_csv: "data/splits/test.csv"
+  split_manifest_csv: "data/splits/split_manifest.csv"
+  split_report_csv: "data/splits/split_report.csv"
+  split_metadata_json: "data/splits/split_metadata.json"
+  # Change this to a Google Drive path in Colab (e.g. "/content/drive/MyDrive/aste_outputs")
+  output_root: "aste_outputs"
+
+model:
+  # Official DziriBERT checkpoint on Hugging Face (BERT-base architecture, hidden_size=768).
+  # Hidden size is always read dynamically from the loaded AutoConfig.
+  encoder_name: "alger-ia/dziribert"
+  tokenizer_name: "alger-ia/dziribert"
+  use_fast_tokenizer: true
+  max_subword_length: 512
+  max_span_width: 8              # W: hyperparameter (try 5, 8, 10 in separate runs)
+  width_embedding_dim: 32        # f_width embedding dimension (try 16, 32, 50)
+  distance_embedding_dim: 32     # f_distance embedding dimension (try 16, 32, 50)
+  max_distance_bucket: 64        # Distances >= max_distance_bucket clamp to final bucket
+  mention_hidden_dim: 256        # Mention FFNN hidden size (try 128, 256, 384)
+  triplet_hidden_dim: 256        # Triplet FFNN hidden size (try 128, 256, 384)
+  activation: "gelu"             # "gelu" or "relu"
+  dropout: 0.2                   # Try 0.1, 0.2, 0.3
+  pruning_ratio: 0.5             # z: fixed hyperparameter (try 0.25, 0.5, 1.0)
+  freeze_encoder: false          # Must remain false for standard joint fine-tuning
+
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  seed: 42
+  missing_topic_label: "Missing topic"
+  stratify_by_topic: true
+  stratify_by_has_triplet: true
+  min_stratum_for_three_way: 3   # Fallback documented when a stratum is too small
+
+training:
+  seed: 42
+  run_name: "dziribert_aste"     # Prefix for auto-generated run_id
+  run_id: null                   # Set explicitly or leave null for timestamped run_id
+  epochs: 15
+  batch_size: 8                  # Start with 8 on T4; lower to 4 if VRAM is tight
+  eval_batch_size: 16
+  gradient_accumulation_steps: 1 # Increase for larger effective batch size
+  encoder_lr: 2.0e-5             # Try 1e-5, 2e-5, 3e-5
+  head_lr: 1.0e-3                # Try 5e-4, 1e-3
+  weight_decay: 0.01             # Try 0.0, 0.01
+  warmup_ratio: 0.10             # Fraction of total optimizer steps
+  scheduler: "linear"            # "linear" or "cosine"
+  max_grad_norm: 1.0
+  early_stopping_patience: 3     # Stop after N epochs without val exact-triplet micro-F1 gain
+  early_stopping_min_delta: 0.0
+  fp16: true                     # Automatically enabled only on CUDA when fp16=true
+  num_workers: 0                 # Safe default across Windows / Colab
+  drop_invalid_rows_for_training: false  # Do not silently drop rows
+  # Resume training from a specific checkpoint directory (e.g. aste_outputs/checkpoints/<run_id>/epoch_0003)
+  resume_from_checkpoint: null
+  # Loss weights (start equal, matching the paper's unweighted sum)
+  lambda_mention: 1.0
+  lambda_triplet: 1.0
+  # Class imbalance handling
+  imbalance:
+    use_class_weights: false     # Start with unweighted cross-entropy
+    weight_scheme: "sqrt_inv"    # "sqrt_inv" or "inv_capped"
+    max_class_weight: 10.0       # Cap for inverse-frequency weights
+    # Optional controlled sampling of invalid pairs during training only
+    negative_pair_sampling:
+      enabled: false
+      neg_to_pos_ratio: 10.0     # Keep up to ratio * n_pos invalid pairs per comment
+      min_negatives_per_comment: 5
+
+mlm:
+  enabled: false                 # Toggled via --with-mlm on train_aste CLI
+  corpus_source: "train_split_only"  # Strictly train partition comment_text only
+  epochs: 5
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  learning_rate: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.10
+  max_seq_length: 256
+  mlm_probability: 0.15
+  fp16: true
+  seed: 42
+  save_dir: null                 # Defaults to aste_outputs/checkpoints/<run_id>/mlm_encoder
+
+evaluation:
+  # Always run an injection-free evaluation pass on the train split after each epoch
+  evaluate_train_each_epoch: true
+  run_test_after_training: true  # Test set evaluated once using best val checkpoint
+  eval_without_gold_injection: true  # Must remain true for valid comparable metrics
+  ap_average_metric_name: "AP"   # Consistent naming ("AP" or "AUPRC")
+  save_predictions: true
+
+checkpointing:
+  save_every_epoch: true
+  keep_last_n_epochs: null       # null = keep all epoch checkpoints
+  save_best_model: true          # Saved to aste_outputs/best_model/
+  primary_metric: "end_to_end_micro_f1"  # Selected on validation split only
+
+logging:
+  level: "INFO"
+  log_to_file: true
+
+plotting:
+  enabled: true
+  dpi: 150
+  format: "png"
+  generate_topic_eda: true
+  generate_confusion_matrices: true
+  generate_learning_curves: true

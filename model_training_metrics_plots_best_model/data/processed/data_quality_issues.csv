@@ -1,0 +1,67 @@
+﻿row_index,row_id,comment_id,issue_type,severity,detail
+627,row_0627,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+628,row_0628,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+629,row_0629,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+630,row_0630,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+631,row_0631,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+632,row_0632,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+633,row_0633,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+634,row_0634,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+635,row_0635,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+636,row_0636,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+637,row_0637,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+638,row_0638,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+639,row_0639,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+640,row_0640,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+641,row_0641,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+642,row_0642,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+643,row_0643,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+644,row_0644,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+645,row_0645,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+646,row_0646,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+647,row_0647,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+648,row_0648,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+649,row_0649,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+650,row_0650,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+651,row_0651,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+652,row_0652,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+653,row_0653,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+654,row_0654,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+655,row_0655,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+656,row_0656,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+657,row_0657,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+658,row_0658,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+659,row_0659,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+660,row_0660,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+661,row_0661,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+662,row_0662,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+663,row_0663,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+664,row_0664,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+665,row_0665,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+666,row_0666,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+667,row_0667,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+668,row_0668,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+669,row_0669,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+670,row_0670,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+671,row_0671,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+672,row_0672,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+673,row_0673,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+674,row_0674,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+675,row_0675,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+676,row_0676,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+677,row_0677,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+678,row_0678,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+679,row_0679,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+680,row_0680,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+681,row_0681,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+682,row_0682,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+683,row_0683,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+684,row_0684,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+685,row_0685,,missing_topic,info,Missing topic retained and assigned to 'Missing topic' for splitting
+126,cid_565.0,565.0,duplicate_comment_exact,warning,"Exact duplicate group of size 2 at rows [126, 561]; unique_annotations=1"
+561,cid_2061.0,2061.0,duplicate_comment_exact,warning,"Exact duplicate group of size 2 at rows [126, 561]; unique_annotations=1"
+247,cid_986.0,986.0,duplicate_comment_exact,warning,"Exact duplicate group of size 2 at rows [247, 287]; unique_annotations=1"
+287,cid_1150.0,1150.0,duplicate_comment_exact,warning,"Exact duplicate group of size 2 at rows [247, 287]; unique_annotations=1"
+315,cid_1226.0,1226.0,duplicate_comment_exact,warning,"Exact duplicate group of size 2 at rows [315, 472]; unique_annotations=1"
+472,cid_1707.0,1707.0,duplicate_comment_exact,warning,"Exact duplicate group of size 2 at rows [315, 472]; unique_annotations=1"
+213,cid_887.0,887.0,exceeds_max_subword_length,warning,subword_length=526 > max_subword_length=512; truncates_gold=False

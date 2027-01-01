@@ -1,0 +1,103 @@
+paths:
+  raw_csv: full_comments.csv
+  processed_dir: data/processed
+  validated_csv: data/processed/validated_comments.csv
+  data_quality_report_json: data/processed/data_quality_report.json
+  data_quality_report_csv: data/processed/data_quality_issues.csv
+  splits_dir: data/splits
+  train_csv: data/splits/train.csv
+  validation_csv: data/splits/validation.csv
+  test_csv: data/splits/test.csv
+  split_manifest_csv: data/splits/split_manifest.csv
+  split_report_csv: data/splits/split_report.csv
+  split_metadata_json: data/splits/split_metadata.json
+  output_root: /content/aste_outputs
+model:
+  encoder_name: alger-ia/dziribert
+  tokenizer_name: alger-ia/dziribert
+  use_fast_tokenizer: true
+  max_subword_length: 512
+  max_span_width: 4
+  width_embedding_dim: 32
+  distance_embedding_dim: 32
+  max_distance_bucket: 64
+  mention_hidden_dim: 256
+  triplet_hidden_dim: 256
+  activation: gelu
+  dropout: 0.2
+  pruning_ratio: 0.3
+  freeze_encoder: false
+split:
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  seed: 42
+  missing_topic_label: Missing topic
+  stratify_by_topic: true
+  stratify_by_has_triplet: true
+  min_stratum_for_three_way: 3
+training:
+  seed: 42
+  run_name: dziribert_aste
+  run_id: dziribert_aste_20261230_015007_s42
+  epochs: 15
+  batch_size: 8
+  eval_batch_size: 16
+  gradient_accumulation_steps: 1
+  encoder_lr: 2.0e-05
+  head_lr: 0.001
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  scheduler: linear
+  max_grad_norm: 1.0
+  early_stopping_patience: 3
+  early_stopping_min_delta: 0.0
+  fp16: true
+  num_workers: 0
+  drop_invalid_rows_for_training: false
+  resume_from_checkpoint: null
+  lambda_mention: 1.0
+  lambda_triplet: 1.0
+  imbalance:
+    use_class_weights: true
+    weight_scheme: sqrt_inv
+    max_class_weight: 10.0
+    negative_pair_sampling:
+      enabled: true
+      neg_to_pos_ratio: 10.0
+      min_negatives_per_comment: 5
+mlm:
+  enabled: false
+  corpus_source: train_split_only
+  epochs: 5
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  learning_rate: 5.0e-05
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_seq_length: 256
+  mlm_probability: 0.15
+  fp16: true
+  seed: 42
+  save_dir: null
+evaluation:
+  evaluate_train_each_epoch: true
+  run_test_after_training: true
+  eval_without_gold_injection: true
+  ap_average_metric_name: AP
+  save_predictions: true
+checkpointing:
+  save_every_epoch: true
+  keep_last_n_epochs: 1
+  save_best_model: true
+  primary_metric: end_to_end_micro_f1
+logging:
+  level: INFO
+  log_to_file: true
+plotting:
+  enabled: true
+  dpi: 150
+  format: png
+  generate_topic_eda: true
+  generate_confusion_matrices: true
+  generate_learning_curves: true

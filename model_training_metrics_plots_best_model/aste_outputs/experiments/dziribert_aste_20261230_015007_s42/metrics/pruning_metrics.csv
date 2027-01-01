@@ -1,0 +1,4 @@
+﻿split,run_id,seed,W,z,epoch,eval_mode,gold_injection_enabled,target_pool_recall,opinion_pool_recall,target_pool_precision,opinion_pool_precision,gold_triplets_denominator,survived_gold_triplets,target_only_survived,opinion_only_survived,gold_pair_survival_rate,gold_targets_in_candidates,gold_targets_retained,gold_opinions_in_candidates,gold_opinions_retained
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,0.998061,0.998597,0.306262,0.317715,2211,2201,3,7,0.995477,2060,2059,2137,2136
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,0.914894,0.875,0.211823,0.218391,154,126,14,9,0.818182,141,129,152,133
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,0.921986,0.934641,0.19403,0.213433,154,135,8,9,0.876623,141,130,153,143

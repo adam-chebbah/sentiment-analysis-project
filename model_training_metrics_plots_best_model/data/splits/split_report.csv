@@ -1,0 +1,133 @@
+﻿split,section,category,count,percentage
+train,overall,comments_total,481,70.12
+train,overall,comments_with_triplet,481,100.0
+train,overall,comments_without_triplet,0,0.0
+train,overall,triplets_total,741,70.64
+train,triplet_sentiment,Pos,522,70.45
+train,triplet_sentiment,Neg,212,28.61
+train,triplet_sentiment,Neu,7,0.94
+validation,overall,comments_total,106,15.45
+validation,overall,comments_with_triplet,106,100.0
+validation,overall,comments_without_triplet,0,0.0
+validation,overall,triplets_total,154,14.68
+validation,triplet_sentiment,Pos,111,72.08
+validation,triplet_sentiment,Neg,42,27.27
+validation,triplet_sentiment,Neu,1,0.65
+test,overall,comments_total,99,14.43
+test,overall,comments_with_triplet,99,100.0
+test,overall,comments_without_triplet,0,0.0
+test,overall,triplets_total,154,14.68
+test,triplet_sentiment,Pos,125,81.17
+test,triplet_sentiment,Neg,27,17.53
+test,triplet_sentiment,Neu,2,1.3
+total,overall,comments_total,686,100.0
+total,overall,comments_with_triplet,686,100.0
+total,overall,comments_without_triplet,0,0.0
+total,overall,triplets_total,1049,100.0
+total,triplet_sentiment,Pos,758,72.26
+total,triplet_sentiment,Neg,281,26.79
+total,triplet_sentiment,Neu,10,0.95
+train,topic_comments,tharu vs coolray,69,69.7
+validation,topic_comments,tharu vs coolray,15,15.15
+test,topic_comments,tharu vs coolray,15,15.15
+total,topic_comments,tharu vs coolray,99,100.0
+train,topic_comments,gx3 pro,50,70.42
+validation,topic_comments,gx3 pro,11,15.49
+test,topic_comments,gx3 pro,10,14.08
+total,topic_comments,gx3 pro,71,100.0
+train,topic_comments,t cross,26,68.42
+validation,topic_comments,t cross,6,15.79
+test,topic_comments,t cross,6,15.79
+total,topic_comments,t cross,38,100.0
+train,topic_comments,gs3 vs coolray,26,68.42
+validation,topic_comments,gs3 vs coolray,6,15.79
+test,topic_comments,gs3 vs coolray,6,15.79
+total,topic_comments,gs3 vs coolray,38,100.0
+train,topic_comments,t roc,25,69.44
+validation,topic_comments,t roc,6,16.67
+test,topic_comments,t roc,5,13.89
+total,topic_comments,t roc,36,100.0
+train,topic_comments,euro chinoi,25,69.44
+validation,topic_comments,euro chinoi,6,16.67
+test,topic_comments,euro chinoi,5,13.89
+total,topic_comments,euro chinoi,36,100.0
+train,topic_comments,x70 plus,20,71.43
+validation,topic_comments,x70 plus,4,14.29
+test,topic_comments,x70 plus,4,14.29
+total,topic_comments,x70 plus,28,100.0
+train,topic_comments,cvt chinoise,20,71.43
+validation,topic_comments,cvt chinoise,4,14.29
+test,topic_comments,cvt chinoise,4,14.29
+total,topic_comments,cvt chinoise,28,100.0
+train,topic_comments,tiggo 4 pro,20,71.43
+validation,topic_comments,tiggo 4 pro,4,14.29
+test,topic_comments,tiggo 4 pro,4,14.29
+total,topic_comments,tiggo 4 pro,28,100.0
+train,topic_comments,taqua,20,71.43
+validation,topic_comments,taqua,4,14.29
+test,topic_comments,taqua,4,14.29
+total,topic_comments,taqua,28,100.0
+train,topic_comments,tiggo 2 pro,18,69.23
+validation,topic_comments,tiggo 2 pro,4,15.38
+test,topic_comments,tiggo 2 pro,4,15.38
+total,topic_comments,tiggo 2 pro,26,100.0
+train,topic_comments,chinois general,16,72.73
+validation,topic_comments,chinois general,3,13.64
+test,topic_comments,chinois general,3,13.64
+total,topic_comments,chinois general,22,100.0
+train,topic_comments,coolray,16,72.73
+validation,topic_comments,coolray,3,13.64
+test,topic_comments,coolray,3,13.64
+total,topic_comments,coolray,22,100.0
+train,topic_comments,emegrand,12,66.67
+validation,topic_comments,emegrand,3,16.67
+test,topic_comments,emegrand,3,16.67
+total,topic_comments,emegrand,18,100.0
+train,topic_comments,vs5,12,70.59
+validation,topic_comments,vs5,3,17.65
+test,topic_comments,vs5,2,11.76
+total,topic_comments,vs5,17,100.0
+train,topic_comments,mg5 vs riewe i5,10,71.43
+validation,topic_comments,mg5 vs riewe i5,2,14.29
+test,topic_comments,mg5 vs riewe i5,2,14.29
+total,topic_comments,mg5 vs riewe i5,14,100.0
+train,topic_comments,mg5,9,69.23
+validation,topic_comments,mg5,2,15.38
+test,topic_comments,mg5,2,15.38
+total,topic_comments,mg5,13,100.0
+train,topic_comments,vs7,9,69.23
+validation,topic_comments,vs7,2,15.38
+test,topic_comments,vs7,2,15.38
+total,topic_comments,vs7,13,100.0
+train,topic_comments,mpi 1.5m vs tsi 1.0,8,66.67
+validation,topic_comments,mpi 1.5m vs tsi 1.0,2,16.67
+test,topic_comments,mpi 1.5m vs tsi 1.0,2,16.67
+total,topic_comments,mpi 1.5m vs tsi 1.0,12,100.0
+train,topic_comments,gs3 medium vs coolray super max,8,72.73
+validation,topic_comments,gs3 medium vs coolray super max,2,18.18
+test,topic_comments,gs3 medium vs coolray super max,1,9.09
+total,topic_comments,gs3 medium vs coolray super max,11,100.0
+train,topic_comments,kx1,8,72.73
+validation,topic_comments,kx1,2,18.18
+test,topic_comments,kx1,1,9.09
+total,topic_comments,kx1,11,100.0
+train,topic_comments,gs3,7,70.0
+validation,topic_comments,gs3,2,20.0
+test,topic_comments,gs3,1,10.0
+total,topic_comments,gs3,10,100.0
+train,topic_comments,livan global vs chinoise,4,66.67
+validation,topic_comments,livan global vs chinoise,1,16.67
+test,topic_comments,livan global vs chinoise,1,16.67
+total,topic_comments,livan global vs chinoise,6,100.0
+train,topic_comments,mg5 vs livan,1,100.0
+validation,topic_comments,mg5 vs livan,0,0.0
+test,topic_comments,mg5 vs livan,0,0.0
+total,topic_comments,mg5 vs livan,1,100.0
+train,topic_comments,kx1 vs livan,1,100.0
+validation,topic_comments,kx1 vs livan,0,0.0
+test,topic_comments,kx1 vs livan,0,0.0
+total,topic_comments,kx1 vs livan,1,100.0
+train,topic_comments,Missing topic,41,69.49
+validation,topic_comments,Missing topic,9,15.25
+test,topic_comments,Missing topic,9,15.25
+total,topic_comments,Missing topic,59,100.0

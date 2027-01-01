@@ -1,0 +1,10 @@
+﻿split,run_id,seed,W,z,epoch,eval_mode,gold_injection_enabled,module,actual_class,Target,Opinion,Invalid
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Target,2060,0,0
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Opinion,0,2137,0
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Invalid,9,6,68396
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Target,86,1,54
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Opinion,1,96,55
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Invalid,55,59,6453
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Target,72,0,69
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Opinion,0,91,62
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,mention,Invalid,38,44,7369

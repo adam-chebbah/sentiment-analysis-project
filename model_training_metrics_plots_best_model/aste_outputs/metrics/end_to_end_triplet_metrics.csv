@@ -1,0 +1,13 @@
+﻿split,run_id,seed,W,z,epoch,eval_mode,gold_injection_enabled,scope,tp,predicted_count,gold_count,precision,recall,f1,sentiment_macro_f1,sentiment_macro_included_classes,gold_pair_survival_rate,target_pruning_recall,opinion_pruning_recall
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,ALL_MICRO,2199,3018,2211,0.728628,0.994573,0.841079,0.793987,"Pos,Neg,Neu",0.995477,0.998061,0.998597
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Pos,1558,2090,1562,0.745455,0.997439,0.853231,0.793987,"Pos,Neg,Neu",0.995477,0.998061,0.998597
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Neg,620,890,628,0.696629,0.987261,0.816864,0.793987,"Pos,Neg,Neu",0.995477,0.998061,0.998597
+train,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Neu,21,38,21,0.552632,1.0,0.711864,0.793987,"Pos,Neg,Neu",0.995477,0.998061,0.998597
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,ALL_MICRO,67,135,154,0.496296,0.435065,0.463668,0.286163,"Pos,Neg,Neu",0.818182,0.914894,0.875
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Pos,54,104,111,0.519231,0.486486,0.502326,0.286163,"Pos,Neg,Neu",0.818182,0.914894,0.875
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Neg,13,31,42,0.419355,0.309524,0.356164,0.286163,"Pos,Neg,Neu",0.818182,0.914894,0.875
+validation,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Neu,0,0,1,0.0,0.0,0.0,0.286163,"Pos,Neg,Neu",0.818182,0.914894,0.875
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,ALL_MICRO,53,98,154,0.540816,0.344156,0.420635,0.237129,"Pos,Neg,Neu",0.876623,0.921986,0.934641
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Pos,48,86,125,0.55814,0.384,0.454976,0.237129,"Pos,Neg,Neu",0.876623,0.921986,0.934641
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Neg,5,12,27,0.416667,0.185185,0.25641,0.237129,"Pos,Neg,Neu",0.876623,0.921986,0.934641
+test,dziribert_aste_20261230_015007_s42,42,4,0.3,12,evaluation_no_injection,False,sentiment_Neu,0,0,2,0.0,0.0,0.0,0.237129,"Pos,Neg,Neu",0.876623,0.921986,0.934641
